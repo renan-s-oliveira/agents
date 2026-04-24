@@ -1,0 +1,3 @@
+# Auto Improvements
+
+(Sugestões automáticas)
