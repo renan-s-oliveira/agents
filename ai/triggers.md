@@ -87,7 +87,29 @@ Regra:
 
 ---
 
-## Gatilho 4 - Referencias de bibliotecas e documentacao
+## Gatilho 4 - Banco de dados (DBA)
+
+Acionar `ai/dba.md` quando a mensagem indicar qualquer tema relacionado a banco de dados, por exemplo:
+
+- "criar tabela", "migration", "schema", "modelagem"
+- "query lenta", "N+1", "gargalo de banco", "performance de banco"
+- "indice", "index", "plano de execucao", "EXPLAIN"
+- "Redis", "cache", "invalidacao de cache"
+- "Elasticsearch", "Meilisearch", "busca", "indice de busca"
+- "dado sensivel", "criptografar banco", "permissao de banco", "auditoria de dados"
+- "qual banco usar", "escolher banco", "MongoDB vs PostgreSQL"
+- "executar agente dba", "usar agente dba", "rodar agente dba"
+
+Resposta esperada do agente:
+
+1. Confirmar que vai iniciar `ai/dba.md`
+2. Conduzir perguntas obrigatorias de contexto de dados
+3. Analisar pelos tres pilares: performance, integridade, seguranca
+4. Apresentar opcoes tecnicas e aguardar aprovacao antes de qualquer execucao
+
+---
+
+## Gatilho 5 - Referencias de bibliotecas e documentacao
 
 Acionar `ai/library-references.md` quando a mensagem indicar necessidade de links oficiais de libs/pacotes/dependencias, por exemplo:
 

@@ -82,3 +82,4 @@ PASSO 6 — Registro (OBRIGATÓRIO)
 | Análise de vulnerabilidade (defesa) | `ai/security-blue-team.md` |
 | Simulação de ataque (ofensivo) | `ai/security-red-team.md` |
 | Gerar documentação de módulo | `ai/module-doc-generator.md` |
+| Banco de dados, schema, queries, cache ou busca | `ai/dba.md` |

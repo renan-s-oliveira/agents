@@ -12,6 +12,7 @@ Este arquivo descreve habilidades reutilizaveis do ecossistema de agentes.
 | Leitura de contexto de modulo | `ai/module-context-reader.md` | Entender codigo existente antes de agir |
 | Roteamento por intencao | `ai/triggers.md` | Acionar fluxo correto por contexto da mensagem |
 | Referencias oficiais de bibliotecas | `ai/library-references.md` | Consultar links oficiais de docs para pacotes/libs/dependencias |
+| Especialista em banco de dados (DBA) | `ai/dba.md` | Análise de schema, queries, índices, cache, busca e segurança de dados |
 
 ---
 
