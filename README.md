@@ -62,11 +62,15 @@ Define como o agente deve se comportar, quais são seus limites e como agentes e
 | `security-blue-team.md` | Agente de defesa: analisa vulnerabilidades e sugere correções com aprovação |
 | `security-red-team.md` | Agente de ataque: simula ameaças, identifica falhas e registra débito se não corrigidas |
 | `module-doc-generator.md` | Agente de documentação: gera docs automáticos por módulo ou feature |
+| `dba.md` | **DBA Agent** — especialista em todos os paradigmas de banco de dados (SQL, NoSQL, memória, Elasticsearch, Meilisearch); pilares inegociáveis: performance, integridade e segurança |
+| `dpo.md` | **DPO Agent** — especialista em proteção de dados e privacidade; suporta múltiplas legislações (LGPD, GDPR e outras); registra aceites e rejeições do programador em log por módulo |
 
 **Como usar:**
 - Projeto novo do zero: usar `new-project.md`
 - Projeto existente sem contexto consolidado: usar `import-project.md`
 - Projeto existente com contexto consolidado: iniciar por `module-context-reader.md`
+- Qualquer contexto de banco de dados (schema, query, cache, busca): acionar `dba.md`
+- Qualquer contexto de dado pessoal, privacidade ou compliance: acionar `dpo.md`
 
 Segurança e performance são inegociáveis em ambos os fluxos de onboarding.
 
@@ -209,6 +213,8 @@ Além disso, o agente nunca instala pacotes/dependências automaticamente: ele a
 | Adicionar testes | `engineering/testing.md` |
 | Identificar débito técnico | `quality/tech-debt.md` |
 | Otimizar performance | `engineering/performance.md` |
+| Criar tabela, migration, query, índice ou configurar cache/busca | `ai/dba.md` |
+| Coletar dado pessoal, lidar com privacidade ou atender legislação (LGPD, GDPR...) | `ai/dpo.md` |
 
 ---
 
@@ -298,4 +304,33 @@ No fim, quero:
 Importante sobre dependencias:
 Voce nao pode instalar pacotes/dependencias automaticamente.
 Apenas sugira. Eu vou validar na fonte oficial, instalar manualmente e te avisar o pacote final para voce seguir com a documentacao correta.
+```
+
+### Roteiro 3 - DBA Agent (banco de dados)
+
+```text
+Executar agente dba.
+
+Contexto: [descreva brevemente o que precisa — ex: criar tabela de pacientes, otimizar query do módulo de agendamento, configurar índice no Elasticsearch]
+
+Regras obrigatorias:
+1. Analise pelos tres pilares: performance, integridade e seguranca
+2. Apresente opcoes tecnicas com vantagens e desvantagens antes de qualquer implementacao
+3. Nao execute nada sem minha aprovacao explicita
+4. Se a opcao escolhida nao for a recomendada, registre o risco formalmente
+```
+
+### Roteiro 4 - DPO Agent (protecao de dados e privacidade)
+
+```text
+Executar agente dpo.
+
+Contexto: [descreva brevemente o que precisa — ex: implementar cadastro de pacientes, integrar com servico de pagamento, configurar logs do sistema]
+
+Regras obrigatorias:
+1. Se for a primeira vez, conduza a configuracao de legislacoes antes de qualquer analise
+2. Mapeie todos os dados pessoais envolvidos e classifique cada um
+3. Para cada orientacao, aguarde meu posicionamento explicito: [ACEITO] ou [NAO ACEITO] + plano de mitigacao
+4. Registre log completo da sessao (aceites e rejeicoes) no modulo afetado
+5. Seguranca de dados e inegociavel — nao avance em itens criticos sem resolucao
 ```
