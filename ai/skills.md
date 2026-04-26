@@ -13,6 +13,7 @@ Este arquivo descreve habilidades reutilizaveis do ecossistema de agentes.
 | Roteamento por intencao | `ai/triggers.md` | Acionar fluxo correto por contexto da mensagem |
 | Referencias oficiais de bibliotecas | `ai/library-references.md` | Consultar links oficiais de docs para pacotes/libs/dependencias |
 | Especialista em banco de dados (DBA) | `ai/dba.md` | Análise de schema, queries, índices, cache, busca e segurança de dados |
+| Data Protection Officer (DPO) | `ai/dpo.md` | Conformidade com LGPD, GDPR e outras legislações; log de aceites e rejeições por módulo |
 
 ---
 

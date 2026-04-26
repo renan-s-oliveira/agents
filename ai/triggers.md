@@ -88,7 +88,6 @@ Regra:
 ---
 
 ## Gatilho 4 - Banco de dados (DBA)
-
 Acionar `ai/dba.md` quando a mensagem indicar qualquer tema relacionado a banco de dados, por exemplo:
 
 - "criar tabela", "migration", "schema", "modelagem"
@@ -109,10 +108,31 @@ Resposta esperada do agente:
 
 ---
 
-## Gatilho 5 - Referencias de bibliotecas e documentacao
+## Gatilho 5 - Protecao de dados e privacidade (DPO)
+
+Acionar `ai/dpo.md` quando a mensagem indicar qualquer tema relacionado a dado pessoal, privacidade ou compliance, por exemplo:
+
+- "dado pessoal", "PII", "informacao do usuario", "cadastro de usuario"
+- "consentimento", "LGPD", "GDPR", "privacidade", "compliance"
+- "dado de saude", "prontuario", "biometrico", "menor de idade"
+- "transferencia de dados", "integracao com terceiro", "exportar dados"
+- "log com dado pessoal", "auditoria de acesso"
+- "base legal", "finalidade de coleta", "retencao de dados", "direito do titular"
+- "executar agente dpo", "usar agente dpo", "rodar agente dpo"
+
+Resposta esperada do agente:
+
+1. Verificar se as legislacoes ja foram configuradas no projeto
+2. Se nao: conduzir inicializacao obrigatoria de legislacoes antes de qualquer analise
+3. Mapear dados pessoais envolvidos e analisar conformidade por legislacao ativa
+4. Orientar o programador e aguardar posicionamento explicito (ACEITO / NAO ACEITO) para cada item
+5. Registrar log completo da sessao no modulo afetado
+
+---
+
+## Gatilho 6 - Referencias de bibliotecas e documentacao
 
 Acionar `ai/library-references.md` quando a mensagem indicar necessidade de links oficiais de libs/pacotes/dependencias, por exemplo:
-
 - "quais docs oficiais para esse pacote"
 - "me passe referencias de biblioteca para Node"
 - "preciso da documentacao da dependencia X"

@@ -83,3 +83,4 @@ PASSO 6 — Registro (OBRIGATÓRIO)
 | Simulação de ataque (ofensivo) | `ai/security-red-team.md` |
 | Gerar documentação de módulo | `ai/module-doc-generator.md` |
 | Banco de dados, schema, queries, cache ou busca | `ai/dba.md` |
+| Proteção de dados, privacidade e legislação (LGPD, GDPR...) | `ai/dpo.md` |
